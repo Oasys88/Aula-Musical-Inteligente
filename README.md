@@ -124,6 +124,22 @@ Son bienvenidas las aportaciones de:
 
 Toda sugerencia o propuesta puede ayudar a construir una educación musical más innovadora, inclusiva y accesible.
 
+📬 Contact
+If you are interested in this project, have ideas to share, or would like to collaborate, please feel free to:
+
+Open a GitHub Issue
+Follow the project on GitHub
+Contact the project author
+Contributions, suggestions and constructive feedback are always welcome.
+
+📬 Contacto
+Si estás interesado en este proyecto, deseas compartir ideas o colaborar, puedes:
+
+Abrir una incidencia (Issue) en GitHub
+Seguir el proyecto en GitHub
+Ponerte en contacto con el autor
+Toda colaboración, sugerencia o comentario constructivo será bien recibido.
+
 ---
 
 ### 🎼 The future of music education may be collaborative, intelligent and accessible for everyone.
