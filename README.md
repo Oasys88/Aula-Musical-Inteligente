@@ -1,3 +1,7 @@
+<p align="center"> 
+<img src="AMI-colores.png" width="350">
+</p>
+
 # 🎵 Aula Musical Inteligente
 
 ## Reimagining Music Education Through Technology
