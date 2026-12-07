@@ -11,7 +11,7 @@
 
 ## Deliverables
 
-- Intelligent Music Classroom Core Principles.
+- Aula Musical Inteligente (AMI) Core Principles.
 - GitHub Repository.
 - Visual Identity.
 - Communication channel for collaborators.
