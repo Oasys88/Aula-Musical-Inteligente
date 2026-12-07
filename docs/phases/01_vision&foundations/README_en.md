@@ -1,0 +1,24 @@
+# PHASE 1 - VISION & FOUNDATIONS
+
+🚧 **In Progress**
+
+## Objectives
+
+- Define the project's philosophy.
+- Identify real educational needs.
+- Establish accessibility and inclusion principles.
+- Build the initial community.
+
+## Deliverables
+
+- Intelligent Music Classroom Core Principles.
+- GitHub Repository.
+- Visual Identity.
+- Communication channel for collaborators.
+
+## Associated Documentation
+
+- `project_philosophy_en.md`
+- `project_philosophy_es.md`
+
+---
