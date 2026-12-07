@@ -1,4 +1,4 @@
-# PHASE 8 - COMPLETE INTELLIGENT MUSIC CLASSROOM
+# PHASE 8 - COMPLETE AULA MUSICAL INTELIGENTE (AMI)
 
 📋 **Planned**
 
@@ -19,7 +19,7 @@ Integrate all systems and establish the complete MIDI and audio signal workflow.
 
 ## Deliverables
 
-- First complete Intelligent Music Classroom installation.
+- First complete Aula Musical Inteligente (AMI) installation.
 
 ## Associated Documentation
 
