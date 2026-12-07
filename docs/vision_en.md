@@ -1,4 +1,5 @@
-# **Smart Music Classroom (SMC)**
+# **Aula Musical Inteligente (AMI)**
+Smart Music Classroom
 
 ## **Vision**
 
