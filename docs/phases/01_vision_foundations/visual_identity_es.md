@@ -2,7 +2,7 @@
 
 ## Propósito
 
-La identidad visual del proyecto Aula Musical Inteligente (AMI) ayuda a comunicar sus valores, visión y objetivos mediante elementos visuales coherentes y reconocibles.
+La identidad visual del proyecto Aula Musical Inteligente (AMI) / Smart Music Classroom (SMC) ayuda a comunicar sus valores, visión y objetivos mediante elementos visuales coherentes y reconocibles.
 
 Una identidad visual clara mejora el reconocimiento del proyecto, fortalece la comunicación y genera una imagen consistente en documentación, presentaciones, sitios web y materiales educativos.
 
@@ -12,7 +12,7 @@ Una identidad visual clara mejora el reconocimiento del proyecto, fortalece la c
 
 **Aula Musical Inteligente (AMI)**
 
-Nombre traducido en inglés:
+Nombre en inglés:
 
 **Smart Music Classroom (SMC)**
 
