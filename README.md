@@ -88,9 +88,7 @@ No contribution is too small. Every idea can help improve the future of music ed
 📬 Contact
 If you are interested in this project, have ideas to share, or would like to collaborate, please feel free to:
 
-Open a GitHub Issue
-Follow the project on GitHub
-Contact the project author
+Open a GitHub Issue, follow the project on GitHub or contact the project author.
 Contributions, suggestions and constructive feedback are always welcome.
 
 ---
@@ -183,9 +181,7 @@ Toda sugerencia o propuesta puede ayudar a construir una educación musical más
 📬 Contacto
 Si estás interesado en este proyecto, deseas compartir ideas o colaborar, puedes:
 
-Abrir una publicación (Issue) en GitHub
-Seguir el proyecto en GitHub
-Ponerte en contacto con el autor
+Abrir una publicación (Issue) en GitHub, seguir el proyecto en GitHub o ponerte en contacto con el autor.
 Toda colaboración, sugerencia o comentario constructivo será bien recibido.
 
 ---
