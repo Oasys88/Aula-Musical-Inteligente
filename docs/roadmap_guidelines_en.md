@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document explains how the Smart Music Classroom (SMC) roadmap should be interpreted, maintained, and evolved over time.
+This document explains how the Aula Musical Inteligente (AMI) roadmap should be interpreted, maintained, and evolved over time.
 
 The roadmap is intended to provide strategic direction for the project while preserving flexibility for innovation, research, collaboration, and educational needs.
 
