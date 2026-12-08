@@ -22,5 +22,9 @@
 - `project_philosophy_es.md`
 - `educational_needs_analysis_en.md`
 - `educational_needs_analysis_es.md`
+- `accessibility_and_inclusion_principles_en.md`
+- `accessibility_and_inclusion_principles_es.md`
+- `community_building_strategy_en.md`
+- `community_building_strategy_es.md`
 
 ---
