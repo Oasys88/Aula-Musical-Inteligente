@@ -1,8 +1,9 @@
 # **Aula Musical Inteligente (AMI)**
+Smart Music Classroom (SMC)
 
 ## **Visión**
 
-El Aula Musical Inteligente es una propuesta educativa y tecnológica destinada a transformar la enseñanza musical mediante la integración de electrónica, sensores, sistemas MIDI, análisis de datos e inteligencia artificial.
+El Aula Musical Inteligente / Smart Music Classroom es una propuesta educativa y tecnológica destinada a transformar la enseñanza musical mediante la integración de electrónica, sensores, sistemas MIDI, análisis de datos e inteligencia artificial.
 
 Su objetivo es crear un entorno de aprendizaje capaz de adaptarse a las necesidades reales del alumnado, proporcionando retroalimentación inmediata, herramientas de evaluación objetiva y nuevas formas de interacción con los instrumentos musicales.
 
@@ -23,7 +24,7 @@ Estas limitaciones dificultan aprovechar plenamente el potencial de la tecnolog�
 
 ### **Nuestra propuesta**
 
-El Aula Musical Inteligente plantea un ecosistema compuesto por instrumentos musicales mejorados mediante sensores, dispositivos electrónicos, sistemas MIDI y plataformas software capaces de recopilar y analizar información educativa en tiempo real.
+El Aula Musical Inteligente / Smart Music Classroom plantea un ecosistema compuesto por instrumentos musicales mejorados mediante sensores, dispositivos electrónicos, sistemas MIDI y plataformas software capaces de recopilar y analizar información educativa en tiempo real.
 
 El objetivo no es sustituir al profesorado, sino proporcionarle herramientas que amplíen sus capacidades docentes.
 
@@ -56,7 +57,7 @@ Entre las futuras líneas de trabajo se encuentran:
 
 ### **Estado del proyecto**
 
-Actualmente el Aula Musical Inteligente se encuentra en fase de investigación, diseño conceptual y búsqueda de colaboradores.
+Actualmente el Aula Musical Inteligente / Smart Music Classroom se encuentra en fase de investigación, diseño conceptual y búsqueda de colaboradores.
 
 Diversos esquemas preliminares y propuestas técnicas están siendo desarrollados y serán publicados progresivamente para su revisión y mejora por parte de la comunidad.
 
