@@ -3,10 +3,11 @@
 </p>
 
 # 🎵 Aula Musical Inteligente (AMI)
+Smart Music Classroom (SMC)
 
 ## Reimagining Music Education Through Technology
 
-Aula Musical Inteligente (AMI) is an international initiative exploring how music education can be enhanced through the integration of MIDI technology, electronics, automation and Artificial Intelligence.
+Aula Musical Inteligente (AMI) / Smart Music Classroom (SMC) is an international initiative exploring how music education can be enhanced through the integration of MIDI technology, electronics, automation and Artificial Intelligence.
 
 Our goal is to create innovative educational tools, interactive learning environments and accessible solutions that help students discover, learn and experience music in new ways.
 
@@ -101,10 +102,11 @@ Contributions, suggestions and constructive feedback are always welcome.
 ## 🇪🇸 Español
 
 # 🎵 Aula Musical Inteligente (AMI)
+Smart Music Classroom (SMC)
 
 ## Reinventando la Educación Musical mediante la Tecnología
 
-Aula Musical Inteligente (AMI) es una iniciativa internacional que explora cómo la enseñanza musical puede enriquecerse mediante la integración de tecnologías MIDI, electrónica, automatización e Inteligencia Artificial.
+Aula Musical Inteligente (AMI) / Smart Music Classroom (SMC) es una iniciativa internacional que explora cómo la enseñanza musical puede enriquecerse mediante la integración de tecnologías MIDI, electrónica, automatización e Inteligencia Artificial.
 
 Nuestro objetivo es desarrollar herramientas educativas innovadoras, entornos interactivos de aprendizaje y soluciones accesibles que ayuden al alumnado a descubrir, aprender y experimentar la música de nuevas formas.
 
