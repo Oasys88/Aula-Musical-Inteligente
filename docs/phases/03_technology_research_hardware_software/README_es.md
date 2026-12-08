@@ -1,6 +1,6 @@
 # FASE 3 - INVESTIGACIÓN TECNOLÓGICA: HARDWARE Y SOFTWARE
 
-📋 **Planificada**
+🚧 **En desarrollo**
 
 ## Objetivos
 
