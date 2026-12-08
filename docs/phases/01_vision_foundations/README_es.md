@@ -20,5 +20,7 @@
 
 - `project_philosophy_en.md`
 - `project_philosophy_es.md`
+- `educational_needs_analysis_en.md`
+- `educational_needs_analysis_es.md`
 
 ---
