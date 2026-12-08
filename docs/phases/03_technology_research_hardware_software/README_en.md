@@ -1,6 +1,6 @@
 # PHASE 3 - TECHNOLOGY RESEARCH: HARDWARE & SOFTWARE
 
-📋 **Planned**
+🚧 **Development**
 
 ## Objectives
 
