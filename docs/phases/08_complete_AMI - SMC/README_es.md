@@ -19,7 +19,7 @@ Integrar todos los sistemas y definir el flujo completo de señal MIDI y audio.
 
 ## Entregables
 
-- Primera instalación completa del Aula Musical Inteligente.
+- Primera instalación completa del Aula Musical Inteligente (AMI) / Smart Music Classroom (SMC).
 
 ## Documentación asociada
 
