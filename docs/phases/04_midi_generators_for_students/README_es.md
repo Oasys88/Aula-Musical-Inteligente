@@ -1,6 +1,6 @@
 # FASE 4 - GENERADORES MIDI PARA EL ALUMNADO
 
-📋 **Planificada**
+🚧 **En desarrollo**
 
 ## Objetivos
 
