@@ -1,4 +1,4 @@
-# PHASE 8 - COMPLETE AULA MUSICAL INTELIGENTE (AMI)
+# PHASE 8 - COMPLETE AMI / SMC
 
 🚧 **Development**
 
@@ -19,7 +19,7 @@ Integrate all systems and establish the complete MIDI and audio signal workflow.
 
 ## Deliverables
 
-- First complete Aula Musical Inteligente (AMI) installation.
+- First complete Aula Musical Inteligente (AMI) / Smart Music Classroom (SMC) installation.
 
 ## Associated Documentation
 
