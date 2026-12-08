@@ -1,6 +1,6 @@
 # PHASE 1 - VISION & FOUNDATIONS
 
-✅ **Operativa**
+✅ **Operational**
 
 ## Objectives
 
@@ -30,5 +30,9 @@
 - `fundamental_principles_es.md`
 - `repository_overview_en.md`
 - `repository_overview_es.md`
+- `visual_identity_en.md`
+- `visual_identity_es.md`
+- `collaboration_and_communication_en.md`
+- `collaboration_and_communication_es.md`
 
 ---
