@@ -1,4 +1,5 @@
 # 🎵 Aula Musical Inteligente (AMI)
+Smart Music Classroom (SMC)
 
 Una iniciativa abierta a largo plazo centrada en explorar cómo las tecnologías MIDI, el software educativo inteligente, las metodologías inclusivas y los sistemas de evaluación en tiempo real pueden transformar la educación musical del siglo XXI.
 
@@ -17,15 +18,14 @@ Una iniciativa abierta a largo plazo centrada en explorar cómo las tecnologías
 
 ## Entregables
 
-- Principios Fundamentales del Aula Musical Inteligente.
+- Principios Fundamentales del Aula Musical Inteligente / Smart Music Classroom.
 - Repositorio GitHub.
 - Identidad visual.
 - Canal de comunicación con colaboradores.
 
 ## Documentación asociada
 
-- `project_philosophy_en.md`
-- `project_philosophy_es.md`
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -57,7 +57,7 @@ Analizar:
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -95,7 +95,7 @@ Seleccionar las tecnologías más adecuadas para su implementación en el aula.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -148,7 +148,7 @@ Definir los dispositivos MIDI más adecuados para diferentes escenarios educativ
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -172,7 +172,7 @@ Desarrollar metodologías específicas para cada tipo de generador MIDI, garanti
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -199,13 +199,13 @@ Desarrollar aplicaciones educativas y sistemas de evaluación automática en tie
 
 ## Entregables
 
-- Primer Ecosistema Software AMI.
+- Primer Ecosistema Software AMI / SMC.
 - Informes en tiempo real sobre el rendimiento del alumnado.
 - Informes sobre la reducción de carga administrativa del profesorado.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -231,11 +231,11 @@ Garantizar que ningún alumno quede excluido de la experiencia de aprendizaje.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
-# FASE 8 - AULA MUSICAL INTELIGENTE COMPLETA
+# FASE 8 - AULA MUSICAL INTELIGENTE / SMRT MUSIC CLASSROOM COMPLETA
 
 📋 **Planificada**
 
@@ -256,11 +256,11 @@ Integrar todos los sistemas y definir el flujo completo de señal MIDI y audio.
 
 ## Entregables
 
-- Primera instalación completa del Aula Musical Inteligente.
+- Primera instalación completa del Aula Musical Inteligente / Smart Music Classroom.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
@@ -286,11 +286,11 @@ Realizar pruebas en entornos educativos reales.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
-# FASE 10 - RED INTERNACIONAL AMI
+# FASE 10 - RED INTERNACIONAL AMI / SMC
 
 📋 **Planificada**
 
@@ -306,14 +306,14 @@ Construir una comunidad internacional abierta con posibilidades futuras para:
 
 ## Entregables
 
-- Convertir el Aula Musical Inteligente en una plataforma abierta para la enseñanza musical del siglo XXI.
+- Convertir el Aula Musical Inteligente / Smart Music Classroom en una plataforma abierta para la enseñanza musical del siglo XXI.
 
 ## Documentación asociada
 
-*Pendiente de definir.*
+La documentación relacionada con esta fase se encuentra en el directorio correspondiente de la fase, dentro del repositorio y puede evolucionar a medida que avance el proyecto.
 
 ---
 
 # 🌍 Visión a Largo Plazo
 
-El Aula Musical Inteligente aspira a convertirse en un ecosistema abierto donde docentes de música, investigadores, desarrolladores de software, diseñadores de hardware e instituciones educativas colaboren para crear experiencias de aprendizaje musical más inclusivas, basadas en datos, motivadoras y eficaces para las futuras generaciones.
+El Aula Musical Inteligente / Smart Music Classroom aspira a convertirse en un ecosistema abierto donde docentes de música, investigadores, desarrolladores de software, diseñadores de hardware e instituciones educativas colaboren para crear experiencias de aprendizaje musical más inclusivas, basadas en datos, motivadoras y eficaces para las futuras generaciones.
