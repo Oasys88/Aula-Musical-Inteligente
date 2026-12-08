@@ -26,7 +26,7 @@
 - `accessibility_and_inclusion_principles_es.md`
 - `community_building_strategy_en.md`
 - `community_building_strategy_es.md`
-- fundamental_principles_en.md
-- fundamental_principles_es.md
+- `fundamental_principles_en.md`
+- `fundamental_principles_es.md`
 
 ---
