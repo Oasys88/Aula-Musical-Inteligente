@@ -28,5 +28,7 @@
 - `community_building_strategy_es.md`
 - `fundamental_principles_en.md`
 - `fundamental_principles_es.md`
+- `repository_overview_en.md`
+- `repository_overview_es.md`
 
 ---
