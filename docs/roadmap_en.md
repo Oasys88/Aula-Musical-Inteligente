@@ -19,15 +19,14 @@ A long-term open initiative focused on exploring how MIDI technologies, intellig
 
 ## Deliverables
 
-- Intelligent Music Classroom Core Principles.
+- Aula Musical Inteligente / Intelligent Music Classroom Core Principles.
 - GitHub Repository.
 - Visual Identity.
 - Communication channel for collaborators.
 
 ## Associated Documentation
 
-- `project_philosophy_en.md`
-- `project_philosophy_es.md`
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -59,7 +58,7 @@ Analyze:
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -97,7 +96,7 @@ Select the most suitable technologies for classroom implementation.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -150,7 +149,7 @@ Define suitable MIDI devices for different classroom scenarios and develop metho
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -174,7 +173,7 @@ Develop specific teaching methodologies for each MIDI generator type, ensuring f
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -201,13 +200,13 @@ Develop educational applications and real-time automatic assessment systems.
 
 ## Deliverables
 
-- First IMC Software Ecosystem.
+- First AMI / SMC Software Ecosystem.
 - Real-time student performance reports.
 - Administrative workload reduction reports for teachers.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -233,11 +232,11 @@ Ensure that no student is excluded from the learning experience.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
-# PHASE 8 - COMPLETE INTELLIGENT MUSIC CLASSROOM
+# PHASE 8 - COMPLETE AULA MUSICAL INTELIGENTE / SMART MUSIC CLASSROOM
 
 📋 **Planned**
 
@@ -258,11 +257,11 @@ Integrate all systems and establish the complete MIDI and audio signal workflow.
 
 ## Deliverables
 
-- First complete Intelligent Music Classroom installation.
+- First complete Aula Musical Inteligente / Smart Music Classroom installation.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
@@ -288,11 +287,11 @@ Conduct real-world trials in educational institutions.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
-# PHASE 10 - INTERNATIONAL IMC NETWORK
+# PHASE 10 - INTERNATIONAL AMI / SMC NETWORK
 
 📋 **Planned**
 
@@ -308,14 +307,14 @@ Build an open international community with future possibilities to:
 
 ## Deliverables
 
-- Transform the Intelligent Music Classroom into an open platform for 21st-century music education.
+- Transform the Aula Musical Inteligente / Smart Music Classroom into an open platform for 21st-century music education.
 
 ## Associated Documentation
 
-*To be defined.*
+The documentation related to this phase is available in the corresponding phase directory of the repository and may evolve as the project develops.
 
 ---
 
 # 🌍 Long-Term Vision
 
-The Intelligent Music Classroom aims to become an open ecosystem where music educators, researchers, software developers, hardware designers, and educational institutions collaborate to create more inclusive, data-driven, engaging, and effective music learning experiences for future generations.
+The Aula Musical Inteligente / Smart Music Classroom aims to become an open ecosystem where music educators, researchers, software developers, hardware designers, and educational institutions collaborate to create more inclusive, data-driven, engaging, and effective music learning experiences for future generations.
