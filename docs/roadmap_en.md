@@ -1,5 +1,5 @@
 # 🎵 Aula Musical Inteligente (AMI)
-Smart Music Classroom
+Smart Music Classroom (SMC)
 
 
 A long-term open initiative focused on exploring how MIDI technologies, intelligent educational software, inclusive methodologies, and real-time assessment systems can transform music education for the 21st century.
