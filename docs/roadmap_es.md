@@ -91,7 +91,7 @@ Seleccionar las tecnologías más adecuadas para su implementación en el aula.
 - Lua
 - Unity
 
-#### **Smart sensors**
+#### **Sensores inteligentes**
 - Sensores Capacitivos
 - Sensores Ópticos
 - Otras tecnologías emergentes
