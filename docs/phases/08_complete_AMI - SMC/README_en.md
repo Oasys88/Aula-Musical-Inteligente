@@ -1,6 +1,6 @@
 # PHASE 8 - COMPLETE AMI / SMC
 
-🚧 **Development**
+🚧 **In Progress**
 
 ## Objectives
 
