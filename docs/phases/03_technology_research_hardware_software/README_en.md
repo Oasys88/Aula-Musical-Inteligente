@@ -1,6 +1,6 @@
 # PHASE 3 - TECHNOLOGY RESEARCH: HARDWARE & SOFTWARE
 
-🚧 **Development**
+🚧 **In Progress**
 
 ## Objectives
 
@@ -8,23 +8,30 @@ Select the most suitable technologies for classroom implementation.
 
 ### Areas of Study
 
-- MIDI Controller Keyboards
-- MIDI
-- USB-MIDI
+#### **Hardware**
+
+- MIDI controller keyboards
+- MIDI Pad controllers
 - Raspberry Pi
+
+#### **Protocolos de comunicación**
+- MIDI
+- MIDI 2.0
+- USB-MIDI
 - RTP-MIDI
+
+#### **Software development**
 - Reaper DAW
 - Python
 - Tkinter
 - Pygame
 - Lua
 - Unity
-- MIDI 2.0
-- MIDI Pad Controllers
-- Smart sensors of various types:
-  - Capacitive
-  - Optical
-  - Other emerging technologies
+
+#### **Smart sensors**
+- Capacitive sensors
+- Óptical sensors
+- Emerging technologies
 
 ## Deliverables
 
