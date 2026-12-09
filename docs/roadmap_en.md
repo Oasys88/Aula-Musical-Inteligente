@@ -8,7 +8,7 @@ A long-term open initiative focused on exploring how MIDI technologies, intellig
 
 # PHASE 1 - VISION & FOUNDATIONS
 
-🚧 **In Progress**
+✅ **Operational**
 
 ## Objectives
 
@@ -64,7 +64,7 @@ The documentation related to this phase is available in the corresponding phase 
 
 # PHASE 3 - TECHNOLOGY RESEARCH: HARDWARE & SOFTWARE
 
-📋 **Planned**
+🚧 **In Progress**
 
 ## Objectives
 
@@ -109,7 +109,7 @@ The documentation related to this phase is available in the corresponding phase 
 
 # PHASE 4 - MIDI GENERATORS FOR STUDENTS
 
-📋 **Planned**
+🚧 **In Progress**
 
 ## Objectives
 
@@ -245,7 +245,7 @@ The documentation related to this phase is available in the corresponding phase 
 
 # PHASE 8 - COMPLETE AULA MUSICAL INTELIGENTE / SMART MUSIC CLASSROOM
 
-📋 **Planned**
+🚧 **In Progress**
 
 ## Objectives
 
