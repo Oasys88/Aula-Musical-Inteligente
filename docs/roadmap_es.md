@@ -71,23 +71,30 @@ Seleccionar las tecnologías más adecuadas para su implementación en el aula.
 
 ### Áreas de estudio
 
+#### **Hardware**
+
 - Teclados Controladores MIDI
-- MIDI
-- USB-MIDI
+- Controladores con Pads MIDI
 - Raspberry Pi
+
+#### **Protocolos de comunicación**
+- MIDI
+- MIDI 2.0
+- USB-MIDI
 - RTP-MIDI
+
+#### **Software en desarrollo**
 - Reaper DAW
 - Python
 - Tkinter
 - Pygame
 - Lua
 - Unity
-- MIDI 2.0
-- Controladores con Pads MIDI
-- Sensores inteligentes de diferentes tipos:
-  - Capacitivos
-  - Ópticos
-  - Otras tecnologías emergentes
+
+#### **Smart sensors**
+- Sensores Capacitivos
+- Sensores Ópticos
+- Otras tecnologías emergentes
 
 ## Entregables
 
