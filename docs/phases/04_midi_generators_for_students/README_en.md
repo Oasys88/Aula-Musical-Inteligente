@@ -1,6 +1,6 @@
 # PHASE 4 - MIDI GENERATORS FOR STUDENTS
 
-🚧 **Development**
+🚧 **In Progress**
 
 ## Objectives
 
