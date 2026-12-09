@@ -7,7 +7,7 @@ Una iniciativa abierta a largo plazo centrada en explorar cómo las tecnologías
 
 # FASE 1 - VISIÓN Y FUNDAMENTOS
 
-🚧 **En desarrollo**
+✅ **Operativa**
 
 ## Objetivos
 
@@ -63,7 +63,7 @@ La documentación relacionada con esta fase se encuentra en el directorio corres
 
 # FASE 3 - INVESTIGACIÓN TECNOLÓGICA: HARDWARE Y SOFTWARE
 
-📋 **Planificada**
+🚧 **En desarrollo**
 
 ## Objetivos
 
@@ -108,7 +108,7 @@ La documentación relacionada con esta fase se encuentra en el directorio corres
 
 # FASE 4 - GENERADORES MIDI PARA EL ALUMNADO
 
-📋 **Planificada**
+🚧 **En desarrollo**
 
 ## Objetivos
 
@@ -244,7 +244,7 @@ La documentación relacionada con esta fase se encuentra en el directorio corres
 
 # FASE 8 - AULA MUSICAL INTELIGENTE / SMRT MUSIC CLASSROOM COMPLETA
 
-📋 **Planificada**
+🚧 **En desarrollo**
 
 ## Objetivos
 
